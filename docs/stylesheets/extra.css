@@ -26,6 +26,19 @@
   border-radius: 8px;
 }
 
+/* Placeholder until a screenshot is added - replace the whole div with ![..](..) */
+.shot {
+  border: 2px dashed var(--md-primary-fg-color);
+  border-radius: 8px;
+  padding: 0.8em 1em;
+  margin: 1em 0;
+  color: var(--md-default-fg-color--light);
+  background: var(--md-code-bg-color);
+}
+.shot code {
+  font-size: 0.75em;
+}
+
 /* Screenshots get a soft border so white UI doesn't blend into the page */
 .md-content img {
   border: 1px solid var(--md-default-fg-color--lightest);

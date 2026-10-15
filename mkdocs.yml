@@ -61,10 +61,10 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/whatsapp
-      link: https://wa.me/92XXXXXXXXXX
+      link: https://wa.me/923121360061
       name: WhatsApp support
     - icon: fontawesome/brands/youtube
-      link: https://www.youtube.com/@dukankhata
+      link: https://www.youtube.com/@DukanKhataPos
       name: Video tutorials
 
 nav:

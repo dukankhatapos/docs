@@ -1,8 +1,9 @@
 <!--
   PAGE TEMPLATE - copy this file to start a new page (it is not shown on the site).
 
-  Images:  put files in docs/assets/images/<section>/  e.g. assets/images/daily-work/sale-1.png
-           link from a page in a subfolder with ../assets/images/...
+  Images:  save files in docs/assets/images/<section>/  e.g. assets/images/daily-work/sale-1.png
+           then replace the placeholder <div class="shot"> block with:
+           ![Short description](../assets/images/daily-work/sale-1.png)
   Videos:  upload to YouTube, copy the ID from the URL (youtube.com/watch?v=THIS_PART)
 -->
 
@@ -18,11 +19,9 @@ One line: what this page helps the user do.
 
 1. Open **Menu > Something**.
 
-    ![Screen description](../assets/images/section/step-1.png)
+    <div class="shot" markdown>:material-camera: **Screenshot:** what the picture should show. Save as `assets/images/section/step-1.png`</div>
 
 2. Fill in **Field name** and press **Save**.
-
-    ![Screen description](../assets/images/section/step-2.png)
 
 !!! tip
     A useful shortcut or hint.
