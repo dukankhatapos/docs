@@ -1,0 +1,33 @@
+/* Dukan Khata brand: teal #149E84, charcoal #252626 */
+:root {
+  --md-primary-fg-color: #149E84;
+  --md-primary-fg-color--light: #3DB89F;
+  --md-primary-fg-color--dark: #0F7A66;
+  --md-accent-fg-color: #149E84;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #252626;
+  --md-accent-fg-color: #3DB89F;
+}
+
+/* Responsive YouTube embed: wrap the iframe in <div class="video"> */
+.video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin: 1em 0;
+}
+.video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 8px;
+}
+
+/* Screenshots get a soft border so white UI doesn't blend into the page */
+.md-content img {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+}

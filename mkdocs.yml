@@ -1,0 +1,89 @@
+site_name: Dukan Khata Help
+site_description: User guide for Dukan Khata POS - how to use, videos and support
+site_url: https://dukankhatapos.github.io/docs/
+repo_url: https://github.com/dukankhatapos/docs
+edit_uri: edit/main/docs/
+
+exclude_docs: |
+  _template.md
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.keys
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  - glightbox   # click a screenshot to zoom
+
+extra:
+  social:
+    - icon: fontawesome/brands/whatsapp
+      link: https://wa.me/92XXXXXXXXXX
+      name: WhatsApp support
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/@dukankhata
+      name: Video tutorials
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - Install: getting-started/install.md
+      - First login: getting-started/first-login.md
+      - Shop settings: getting-started/shop-settings.md
+  - Daily work:
+      - Day open & close: daily-work/day-open-close.md
+      - Make a sale: daily-work/sale.md
+      - Sale return: daily-work/return.md
+      - Expenses: daily-work/expense.md
+  - Stock & purchase:
+      - Items: stock/items.md
+      - Purchase: stock/purchase.md
+  - Parties & payments:
+      - Customers & suppliers: parties/customers-suppliers.md
+      - Payments: parties/payments.md
+  - Backup: backup.md
+  - FAQ & problems: faq.md
+  - Support: support.md
