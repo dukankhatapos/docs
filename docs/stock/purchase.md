@@ -22,7 +22,7 @@ Record every stock you buy from a supplier. Dukan Khata then adds it to stock, u
     - For batch items, enter the **Batch No.** and **Expiry Date** when asked.
 4. Check **Total Qty** and **Total Amount** at the bottom, then click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Purchase window with supplier details and a few products added. Save as `assets/images/stock/purchase-1.png`</div>
+![The Purchase window with supplier details and a few products added](../assets/images/stock/purchase-1.png)
 
 !!! info "Cash purchases and the drawer"
     A **Cash** purchase is paid out of today's drawer and shows at [day close](../daily-work/day-open-close.md). If the drawer doesn't have enough, Dukan Khata offers to add the shortfall as **Cash In from owner**.
@@ -36,7 +36,7 @@ The purchase date cannot be in the future or too far in the past.
 
 In **Inventory > Purchase / Stock**, choose dates under **Filter By Date** and click **Load Record**. Each row shows the **Supplier**, **Total**, **Payment**, **Due Date** and **Status**. Click a purchase to view its items.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the purchase list with date filter. Save as `assets/images/stock/purchase-2.png`</div>
+![The purchase list with date filter](../assets/images/stock/purchase-2.png)
 
 ## Return stock to a supplier
 
@@ -47,7 +47,7 @@ In **Inventory > Purchase / Stock**, choose dates under **Filter By Date** and c
 5. Set the **Return Qty.** for each item, then click **Submit**.
 6. **Save** the purchase. The stock goes down, and the supplier's balance is reduced (or they owe you a refund).
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Purchase Return window with an invoice loaded. Save as `assets/images/stock/purchase-3.png`</div>
+![The Purchase Return window with an invoice loaded](../assets/images/stock/purchase-3.png)
 
 ## Pay a supplier later
 

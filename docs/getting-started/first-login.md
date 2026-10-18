@@ -5,14 +5,14 @@
 1. Open Dukan Khata. The **login screen** appears.
 2. Type your **username** and **password**, then click **Login**.
 
-    <div class="shot" markdown>:material-camera: **Screenshot:** the login screen. Save as `assets/images/getting-started/login-1.png`</div>
+    ![The login screen](../assets/images/getting-started/login-1.png)
 
 What opens next depends on your role:
 
 - **Admin** goes to the **main menu**, with the menu on the left: General, Inventory, Accounts, Reports and Setups.
 - **Cashier** goes straight to the **sale screen**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the main menu (admin) with the left menu visible. Save as `assets/images/getting-started/login-2.png`</div>
+![The main menu (admin) with the left menu visible](../assets/images/getting-started/login-2.png)
 
 !!! warning "Change the password you were given"
     The first username and password come from us at installation. Change the password straight away (see below) and do not share the admin password with cashiers.
@@ -23,19 +23,23 @@ What opens next depends on your role:
 2. Open the **Change Password** tab.
 3. Enter the **Old Password**, then the **New Password** twice, and click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** User Settings, Change Password tab. Save as `assets/images/getting-started/login-3.png`</div>
+![User Settings, Change Password tab](../assets/images/getting-started/login-3.png)
 
-## Add a cashier or another user
+## Users and roles
 
-1. Go to **Setups > User Settings**, **New Account** tab.
-2. Fill in **Name**, **User Name** and **Password** (twice).
-3. Choose the **Role**:
+Your admin and cashier accounts are set up at installation. To add another user, message us on [WhatsApp](../support.md).
+
+To change an existing user:
+
+1. Go to **Setups > User Settings**, **New Account** tab. All users are listed.
+2. Click the **pencil** icon next to the user.
+3. Change the **Name**, **Role** or **Password** (leave the password blank to keep it):
     - **Cashier**: can only use the sale screen.
     - **Admin**: can use everything.
 4. Tick **Purchaser** if this person buys stock from suppliers. Their name will appear in the **Purchase By** list on purchases.
 5. Keep **Active** ticked and click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** New Account tab filled in for a cashier. Save as `assets/images/getting-started/login-4.png`</div>
+![The Update User window for a cashier](../assets/images/getting-started/login-4.png)
 
 ## Stop a user from logging in
 

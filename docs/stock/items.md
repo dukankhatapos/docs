@@ -25,7 +25,7 @@ All of this is in the main menu (admin) under **Inventory**.
 
 4. Click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Product window filled in for a sample item. Save as `assets/images/stock/items-1.png`</div>
+![The Product window filled in for a sample item](../assets/images/stock/items-1.png)
 
 !!! tip "Prices"
     The sale screen uses the **Trade Price**. You can update it any time, or when you record a [purchase](purchase.md) at a new price.
@@ -55,7 +55,7 @@ Use this to enter all your products at once when you start.
 - **Edit:** click the edit icon on the row, change the details, then **Save**.
 - **Delete:** click the delete icon. A product that has already been sold or purchased cannot be deleted. Untick **Active** instead.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Product List with search box, status filter and edit / delete icons. Save as `assets/images/stock/items-3.png`</div>
+![The Product List with search box, status filter and edit / delete icons](../assets/images/stock/items-3.png)
 
 ## Categories and brands
 
@@ -81,4 +81,4 @@ When the stock in Dukan Khata does not match the shelf (stock count, expired or 
 5. Choose the **Adjustment Type**: Audit, Expired, Damage, Shortage, Excess, Theft or Other.
 6. Add more products if needed, check the **Stock In / Stock Out / Net Adjustment Value** totals, and click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Stock Adjustment window with a few products and the totals panel. Save as `assets/images/stock/items-5.png`</div>
+![The Stock Adjustment window with a few products and the totals panel](../assets/images/stock/items-5.png)

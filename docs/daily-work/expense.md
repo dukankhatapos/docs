@@ -11,7 +11,7 @@ For small daily cash expenses paid from the drawer:
 3. Enter the **Amount**, pick the **Category**, and type the **Reason**, for example *"Tea for staff"*.
 4. Click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** Cash In / Out window with Expense selected and a category chosen. Save as `assets/images/daily-work/expense-1.png`</div>
+![Cash In / Out window with Expense selected and a category chosen](../assets/images/daily-work/expense-1.png)
 
 The amount is taken out of the drawer's expected cash at [day close](day-open-close.md).
 
@@ -29,13 +29,13 @@ Use this for any expense, including ones paid by **card / bank**.
     - **Payment Type**: Cash, or Card with a **Bank Account**
 4. Click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the New Expense window filled in. Save as `assets/images/daily-work/expense-2.png`</div>
+![The New Expense window filled in](../assets/images/daily-work/expense-2.png)
 
 ## See, edit or delete expenses
 
 In **Accounts > Expenses**, choose the dates under **Filter By Date** and click **Load Record**. **Total Expense** is shown at the bottom. You can **Export** the list or **Print** it.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Expenses list with Total Expense at the bottom. Save as `assets/images/daily-work/expense-3.png`</div>
+![The Expenses list with Total Expense at the bottom](../assets/images/daily-work/expense-3.png)
 
 - **Edit:** click the edit icon on the row.
 - **Delete:** click the delete icon. A cash expense's amount goes back to the drawer.

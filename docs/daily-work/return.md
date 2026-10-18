@@ -12,16 +12,16 @@ Use this when the customer has the receipt. Dukan Khata checks the original pric
 4. Dukan Khata asks *"Do you want to return this quantity with a sale invoice?"* Click **Yes**.
 5. The **Sale Return** window opens. Type the **invoice number** from the receipt and click **Search**.
 
-    <div class="shot" markdown>:material-camera: **Screenshot:** the Sale Return window with an invoice loaded, showing Sale Qty, Return Qty and Edit Qty columns. Save as `assets/images/daily-work/return-1.png`</div>
+    ![The Sale Return window with an invoice loaded and a return quantity typed in Edit Qty](../assets/images/daily-work/return-1.png)
 
-6. In the list, set the **return quantity** for each item being returned. You cannot return more than was sold, or more than is left after earlier returns.
+6. In the list, type the **return quantity** in **Edit Qty** for each item being returned. You cannot return more than was sold, or more than is left after earlier returns.
 7. Click **Done**. The returned items appear in the cart in **minus**.
 8. Press ++f4++ to settle:
     - If only returning, the bill is in minus. Enter the **refund** as a minus amount, for example `-500`, in **Cash** or **Credit**.
     - If the customer is also buying new items (exchange), add them to the cart as normal. Only the difference is paid or refunded.
 9. Finish and print the receipt as usual.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the cart with a returned item in minus and a new item, showing the net total. Save as `assets/images/daily-work/return-2.png`</div>
+![The cart with a returned item in minus and a new item, showing the net total](../assets/images/daily-work/return-2.png)
 
 ## Return without a receipt
 

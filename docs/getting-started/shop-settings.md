@@ -7,7 +7,7 @@ Your shop name, address and phone number are printed on every receipt and shown 
 1. Log in as **Admin**.
 2. Click **Store Settings** at the top of the main screen.
 
-    <div class="shot" markdown>:material-camera: **Screenshot:** top bar of the main screen with the Store Settings button highlighted. Save as `assets/images/getting-started/settings-1.png`</div>
+    ![Top bar of the main screen with the Store Settings button highlighted](../assets/images/getting-started/settings-1.png)
 
 3. Fill in:
     - **Store Name**: as you want it on the receipt
@@ -15,7 +15,7 @@ Your shop name, address and phone number are printed on every receipt and shown 
     - **Phone Number**
 4. Click **Save**.
 
-    <div class="shot" markdown>:material-camera: **Screenshot:** the Store Settings window filled in. Save as `assets/images/getting-started/settings-2.png`</div>
+    ![The Store Settings window filled in](../assets/images/getting-started/settings-2.png)
 
 ## Before your first sale
 

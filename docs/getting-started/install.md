@@ -31,6 +31,6 @@ Dukan Khata runs on a Windows computer at your shop counter. It works **without 
 
 When Dukan Khata needs activating, the **login screen** shows a code at the bottom. **Click the code** to copy it, then send it to us on [WhatsApp](../support.md). We will activate your copy.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** login screen with the license code at the bottom highlighted. Save as `assets/images/getting-started/install-3.png`</div>
+![Login screen with the license code at the bottom highlighted](../assets/images/getting-started/install-3.png)
 
 Next: [First login](first-login.md)

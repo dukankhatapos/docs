@@ -5,7 +5,7 @@ The sale screen is built for the keyboard and barcode scanner. You can make a fu
 !!! note "Open the day first"
     If you see *"Business day is not open"*, press ++f9++ to [open the day](day-open-close.md).
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the full sale screen with a few items in the cart, labels pointing to the search box, cart, totals and buttons. Save as `assets/images/daily-work/sale-1.png`</div>
+![The full sale screen with a few items in the cart, labels pointing to the search box, cart, totals and buttons](../assets/images/daily-work/sale-1.png)
 
 ## Keyboard shortcuts
 
@@ -35,7 +35,7 @@ The sale screen is built for the keyboard and barcode scanner. You can make a fu
 
 Type the **quantity** and press ++enter++. The item is added to the cart.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the search box showing matching products as you type. Save as `assets/images/daily-work/sale-2.png`</div>
+![The search box showing matching products as you type](../assets/images/daily-work/sale-2.png)
 
 The panel on the right shows the selected product's **Stock**, **Trade Price**, brand, category and barcode.
 
@@ -68,7 +68,7 @@ A discount can never be more than the item's price.
 
 Press ++f4++. The **Payments** window opens with the **Bill Amount**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Payments window showing Cash selected, amount typed, and Change shown. Save as `assets/images/daily-work/sale-3.png`</div>
+![The Payments window showing Cash selected, amount typed, and Change shown](../assets/images/daily-work/sale-3.png)
 
 1. Choose the payment method:
     - ++f1++ **Cash**
@@ -88,7 +88,7 @@ After finishing, Dukan Khata asks *"Do you want to print this invoice?"*
 - **Preview**: shows it on screen first
 - **Cancel**: no receipt
 
-<div class="shot" markdown>:material-camera: **Screenshot:** a printed receipt. Save as `assets/images/daily-work/sale-4.png`</div>
+![A printed receipt](../assets/images/daily-work/sale-4.png)
 
 ## Credit (udhaar) sale
 
@@ -107,7 +107,7 @@ Use this when a customer steps away mid-sale ("bhai, abhi aata hun") and you wan
 - **Restore:** with an **empty** cart, press ++f1++ and pick the stashed sale from the list.
 - **Delete:** in the same list, click the delete icon or press ++del++ to remove a stashed sale the customer will not come back for.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the list of stashed sales with the delete icon. Save as `assets/images/daily-work/sale-5.png`</div>
+![The list of stashed sales with the delete icon](../assets/images/daily-work/sale-5.png)
 
 !!! warning
     Stashed sales must be finished or deleted before you can [close the day](day-open-close.md).

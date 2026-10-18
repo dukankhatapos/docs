@@ -11,7 +11,7 @@ The top bar of the main screen always shows **Backup:** with the time of the las
 - **Normal:** the backup is up to date.
 - **Yellow / red:** the backup is old or failed. Open **Backup** and fix it.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** top bar of the main screen with the Backup status label. Save as `assets/images/backup/backup-1.png`</div>
+![Top bar of the main screen with the Backup status label](assets/images/backup/backup-1.png)
 
 ## Set up backup (one time)
 
@@ -20,7 +20,7 @@ The top bar of the main screen always shows **Backup:** with the time of the las
 3. **Automatic daily backup:** tick **Back up every day at**, choose a time when the computer is usually on, and click **Apply**.
 4. Click **Backup Now** once to check that everything works. **Last attempt** and **Google Drive** should both show success.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Backup window with Google Drive connected and daily backup set. Save as `assets/images/backup/backup-2.png`</div>
+![The Backup window after Backup Now, showing the last backup and the Google Drive and daily backup settings](assets/images/backup/backup-2.png)
 
 !!! tip "Use a Google account you control"
     Use the shop owner's own Google account, not a worker's, so the backups stay with you.

@@ -22,7 +22,7 @@ Dukan Khata works in **business days**. You must **open the day** before you can
     - On your very first day, enter the cash you are starting with.
 4. Click **Open Day**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Day Open window with Counted Cash filled in. Save as `assets/images/daily-work/day-open-1.png`</div>
+![The Day Open window with Counted Cash filled in](../assets/images/daily-work/day-open-1.png)
 
 !!! warning "The previous day must be closed first"
     If yesterday is still open, Dukan Khata asks you to **close it first**, then opens the new day.
@@ -56,9 +56,9 @@ Then:
 7. Add **Remarks** if anything was short or over.
 8. Keep **Print day-end report** ticked and click **Close Day**, then confirm.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Day Close window with summary, counted cash and the Short/Over label visible. Save as `assets/images/daily-work/day-close-1.png`</div>
+![The Day Close window with summary, counted cash and the Short/Over label visible](../assets/images/daily-work/day-close-1.png)
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the printed day-end report. Save as `assets/images/daily-work/day-close-2.png`</div>
+![The printed day-end report](../assets/images/daily-work/day-close-2.png)
 
 !!! danger "Day close cannot be undone"
     Check your counts before you confirm. After closing, you can still view and reprint the day in **Accounts > Cash Management**.
@@ -85,7 +85,7 @@ Use this when cash goes into or out of the drawer **without a sale**: adding cha
 3. Enter the **Amount** and a **Reason**. For Cash In / Out you can pick a **Bank**, if the money came from or went to the bank.
 4. Click **Save**. Today's movements are listed below.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Cash In / Out window. Save as `assets/images/daily-work/cash-in-out-1.png`</div>
+![The Cash In / Out window](../assets/images/daily-work/cash-in-out-1.png)
 
 !!! tip "Not enough cash for a purchase?"
     If you pay a supplier in cash and the drawer does not have enough, Dukan Khata offers to record the shortfall as **Cash In from owner**. The drawer total then stays correct.
@@ -94,4 +94,4 @@ Use this when cash goes into or out of the drawer **without a sale**: adding cha
 
 **Accounts > Cash Management** lists past business days. Pick a **From** / **To** date and click **Load**. Select a day and click **Print Report** to reprint its day-end report.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Cash Management screen with a list of days. Save as `assets/images/daily-work/cash-management-1.png`</div>
+![The Cash Management screen with a list of days](../assets/images/daily-work/cash-management-1.png)

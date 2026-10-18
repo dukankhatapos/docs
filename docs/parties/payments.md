@@ -11,7 +11,7 @@ Use this page to **collect money** from credit customers and **pay suppliers** f
 3. Change the dates to see a period.
 4. Use **Print Statement** to give the customer a printed statement, or **Export** to save it as a file.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the ledger for a customer with balance and Print Statement button. Save as `assets/images/parties/payments-1.png`</div>
+![The ledger for a customer with balance and Print Statement button](../assets/images/parties/payments-1.png)
 
 ## Receive or pay money (Settle Account)
 
@@ -28,7 +28,7 @@ Use this page to **collect money** from credit customers and **pay suppliers** f
 5. **Settle via**: **Cash** or **Card**. For card, pick the **Bank Account**.
 6. Add a **Reference No.** and **Remarks** if you want, then click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Settle Account window with an amount auto-allocated across invoices. Save as `assets/images/parties/payments-2.png`</div>
+![The Settle Account window with an amount auto-allocated across invoices](../assets/images/parties/payments-2.png)
 
 !!! info "Cash payments and the drawer"
     Cash received or paid here is counted in **Settlements (net)** at [day close](../daily-work/day-open-close.md).
@@ -45,7 +45,7 @@ Add every bank account and card machine you use, so card payments and bank depos
 2. Fill in **Account Name** (e.g. *Meezan – card machine*), **Bank Name**, **Account No.**, **Branch** and **Method**.
 3. Keep **Active** ticked and click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Bank Account window filled in. Save as `assets/images/parties/payments-3.png`</div>
+![The Bank Account window filled in](../assets/images/parties/payments-3.png)
 
 ## Reports
 

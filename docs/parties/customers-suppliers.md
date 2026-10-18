@@ -19,7 +19,7 @@ In Dukan Khata, customers and suppliers are kept in **one list**. The same perso
 5. For a **Creditor**, you can set a **Credit Limit**. Leave it blank for no limit.
 6. Click **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Supplier / Customer window with Customer and Creditor ticked and a credit limit. Save as `assets/images/parties/party-1.png`</div>
+![The Supplier / Customer window with Customer and Creditor ticked and a credit limit](../assets/images/parties/party-1.png)
 
 !!! tip "Quick add while selling"
     On the sale screen, click **+** next to **Customer** to add a new customer without leaving the sale.
@@ -46,7 +46,7 @@ The opening balance is locked once the party has any sale or purchase.
 
 In the Supplier/Customer List, click the edit icon on the row, change the details, and **Save**.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Supplier/Customer List. Save as `assets/images/parties/party-2.png`</div>
+![The Supplier/Customer List](../assets/images/parties/party-2.png)
 
 ## See how much they owe
 
