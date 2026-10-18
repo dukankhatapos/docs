@@ -47,7 +47,7 @@ Use this to enter all your products at once when you start.
 3. Choose your file. Dukan Khata checks every row and shows any problems.
 4. Confirm to import.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the Import window showing checked rows before import. Save as `assets/images/stock/items-2.png`</div>
+![The Import window showing checked rows before import](../assets/images/stock/items-2.png)
 
 ## Find, edit or remove a product
 
@@ -68,7 +68,7 @@ For products with **Allow Batch** ticked, each purchase is stored as a **batch**
 - When selling, Dukan Khata picks the batch for you. To choose the batch yourself, press ++ctrl+b++ on the sale screen.
 - In **Products**, click the batch icon on the row to see each batch's stock and expiry date.
 
-<div class="shot" markdown>:material-camera: **Screenshot:** the product batches window showing batch numbers and expiry dates. Save as `assets/images/stock/items-4.png`</div>
+![The product batches window showing batch numbers and expiry dates](../assets/images/stock/items-4.png)
 
 ## Correct the stock (stock adjustment)
 

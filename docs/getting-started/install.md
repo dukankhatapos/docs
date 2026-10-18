@@ -17,12 +17,12 @@ Dukan Khata runs on a Windows computer at your shop counter. It works **without 
 1. Get the **Dukan Khata setup file** from us (on WhatsApp or USB).
 2. Double-click the setup file and click **Next** on each screen, then **Install**.
 
-    <div class="shot" markdown>:material-camera: **Screenshot:** the setup wizard welcome screen. Save as `assets/images/getting-started/install-1.png`</div>
+    ![The setup wizard welcome screen](../assets/images/getting-started/install-1.png)
 
 3. If Windows asks to install **Microsoft .NET Framework 4.7.2**, click **Yes**. The setup does this for you.
 4. When it finishes, open **Dukan Khata** from the desktop icon or the Start menu.
 
-    <div class="shot" markdown>:material-camera: **Screenshot:** the Dukan Khata icon on the desktop. Save as `assets/images/getting-started/install-2.png`</div>
+    ![The Dukan Khata icon on the desktop](../assets/images/getting-started/install-2.png)
 
 !!! tip "Connect the printer and scanner first"
     Install your receipt printer's driver and plug in the barcode scanner **before** you start selling. Set the receipt printer as the **default printer** in Windows.

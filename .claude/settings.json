@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version; if \\(-not \\(Test-Path .venv\\)\\) { python -m venv .venv }; .\\\\.venv\\\\Scripts\\\\pip install -q -r requirements.txt; .\\\\.venv\\\\Scripts\\\\mkdocs build --strict 2>&1 | Select-Object -Last 30; Get-ChildItem site\\\\assets\\\\images\\\\daily-work | Select-Object Name, Length)",
+      "PowerShell(git lfs ls-files 2>$null)",
+      "PowerShell(git check-attr -a docs/assets/images/daily-work/day-open-1.png)",
+      "PowerShell(py --version; Get-ChildItem \"$env:LOCALAPPDATA\\\\Programs\\\\Python\" -ErrorAction SilentlyContinue | Select-Object Name; \\(Get-Command python3 -ErrorAction SilentlyContinue\\).Source)",
+      "PowerShell($c = \\(Invoke-WebRequest \"https://dukankhatapos.github.io/docs/daily-work/day-open-close/\" -UseBasicParsing\\).Content; $i = $c.IndexOf\\(\"Day Open window\"\\); $c.Substring\\([Math]::Max\\(0,$i-600\\), 1200\\))",
+      "PowerShell($c = \\(Invoke-WebRequest \"https://dukankhatapos.github.io/docs/daily-work/day-open-close/\" -UseBasicParsing\\).Content; \\([regex]::Matches\\($c, '.{0,300}day-open-1.{0,300}'\\)\\).Value)",
+      "PowerShell($c = \\(Invoke-WebRequest \"https://dukankhatapos.github.io/docs/daily-work/day-open-close/\" -UseBasicParsing\\).Content; $c.Length; $i = $c.IndexOf\\(\"Open Day</strong>\"\\); $c.Substring\\($i, 1500\\))",
+      "PowerShell(winget install -e --id Python.Python.3.12 --scope user --silent --accept-package-agreements --accept-source-agreements)",
+      "PowerShell($py = \"$env:LOCALAPPDATA\\\\Programs\\\\Python\\\\Python312\\\\python.exe\"; & $py -m venv .venv; .\\\\.venv\\\\Scripts\\\\python -m pip install -q -r requirements.txt; .\\\\.venv\\\\Scripts\\\\pip list 2>$null | Select-String \"mkdocs|glightbox|Markdown \"; .\\\\.venv\\\\Scripts\\\\mkdocs build --strict; $h = Get-Content site\\\\daily-work\\\\day-open-close\\\\index.html -Raw; \\([regex]::Matches\\($h, '.{0,200}day-open-1.{0,200}'\\)\\).Value; \\([regex]::Matches\\($h, '<p></p>'\\)\\).Count)",
+      "PowerShell(.\\\\.venv\\\\Scripts\\\\mkdocs serve -a 127.0.0.1:8000)"
+    ]
+  }
+}
