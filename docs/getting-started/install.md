@@ -6,11 +6,13 @@ Dukan Khata runs on a Windows computer at your shop counter. It works **without 
 
 | | Minimum |
 |---|---|
-| Computer | Windows 10 or Windows 11 |
+| Computer | Windows 10 or Windows 11, 8 GB RAM, SSD |
 | Screen | 1366 × 768 or bigger |
 | Printer (optional) | 80 mm thermal receipt printer |
 | Barcode scanner (optional) | Any USB scanner that types like a keyboard |
 | Internet (optional) | For Google Drive backup only |
+
+Buying a new computer? See [Computer requirements](computer-requirements.md) for the full list and good models.
 
 ## Steps
 

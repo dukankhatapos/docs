@@ -70,6 +70,7 @@ extra:
 nav:
   - Home: index.md
   - Getting started:
+      - Computer requirements: getting-started/computer-requirements.md
       - Install: getting-started/install.md
       - First login: getting-started/first-login.md
       - Shop settings: getting-started/shop-settings.md
